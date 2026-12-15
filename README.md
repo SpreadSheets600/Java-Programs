@@ -25,6 +25,11 @@ A maintained, Markdown-first record of Java (OOPS) laboratory work, commands, an
 | 15-09-2026 | Experiment 15 | [Link](15-09-2026/) |
 | 29-09-2026 | Experiment 16 | [Link](29-09-2026/) |
 | 29-09-2026 | Experiment 17 | [Link](29-09-2026/) |
+| 14-12-2026 | Experiment 18 | [Link](14-12-2026/) |
+| 14-12-2026 | Experiment 19 | [Link](14-12-2026/) |
+| 14-12-2026 | Experiment 20 | [Link](14-12-2026/) |
+| 14-12-2026 | Experiment 21 | [Link](14-12-2026/) |
+| 14-12-2026 | Experiment 22 | [Link](14-12-2026/) |
 
 ## PDF Library
 
